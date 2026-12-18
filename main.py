@@ -25,7 +25,6 @@ agent = create_agent(model=llm, tools=tools)
 
 
 def main():
-    print("Hello from ai-search-agent!")
     result = agent.invoke({"messages":HumanMessage(content="What is the weather in Tokyo")})
     print(result)
 
